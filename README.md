@@ -140,8 +140,6 @@ python run_pipeline.py
 python build_graph.py
 ```
 
----
-
 ## Extraction prompts
 
 The NER+RE prompts follow AlMahri et al. (2024) exactly:
