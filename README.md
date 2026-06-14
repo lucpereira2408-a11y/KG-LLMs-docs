@@ -7,7 +7,7 @@ Academic proof-of-concept reproducing the framework from:
 The main idea is to push further by using exported Bloomberg SPLC (Supply Chain Research) to build the core of the Knowledge Graph. This allows for have a validated core of companies that will be enriched by the LLM scraping. 
 
 **Focal company:** Tesla (EV sector)  
-**Goal:** validate the end-to-end pipeline before applying it to the european industrial sector (Sanofi / Merck Healthcare).
+**Goal:** validate the end-to-end pipeline before applying it to the european industrial sector (ABB).
 
 ---
 
