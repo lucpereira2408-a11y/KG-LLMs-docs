@@ -55,8 +55,8 @@ The main idea is to push further by using exported Bloomberg SPLC (Supply Chain 
 | LLM extraction (Claude Sonnet 4.6) | 852 nodes · 734 relationships |
 | Bloomberg Tier-1 suppliers | 31 confirmed (confidence = 0.95) |
 
-![Supply Chain Graph](outputs/graph_supply_chain.png)
-![Complete Graph](outputs/graph_supply_chain_merged.png)
+![Supply Chain Graph](graph_supply_chain.png)
+![Complete Graph](graph_supply_chain_merged.png)
 
 
 ### Current drawbacks
