@@ -61,8 +61,13 @@ The main idea is to push further by using exported Bloomberg SPLC (Supply Chain 
 
 ### Current drawbacks
 
-- The current local setup doesn't allow for a powerful enough LLM to successfully scrape the data from Wikipedia (missed or wrongfully annontated relationships and suppliers). -> the long term solution is to use an API, for now I manually enter the data in claude.ai to scrape the data using sonnet 4.6.
-- Bloomberg data is fetched using emlyon Lyon campus' terminals and there is currenly no possibility to insert that part in an automated pipeline, export is made through excel or csv files.
+- The current local setup doesn't allow for a powerful enough LLM to successfully scrape the data from Wikipedia (missed or wrongfully annotated relationships and suppliers). -> the long term solution is to use an API, for now I manually enter the data in claude.ai to scrape the data using sonnet 4.6.
+- Bloomberg data is fetched using emlyon Lyon campus' terminals and there is currently no possibility to insert that part in an automated pipeline, export is made through excel or csv files.
+
+## Next steps
+- [ ] Claude API integration for automated extraction at scale
+- [ ] Expand corpus beyond Wikipedia (annual reports, Bloomberg News, SEC filings)
+- [ ] Apply framework to pharmaceutical sector (Sanofi vs. Merck Healthcare)
 
 ---
 
@@ -147,6 +152,7 @@ The NER+RE prompts follow AlMahri et al. (2024) exactly:
 - **JSON output** enforced via Ollama's native format mode
 
 ---
+
 
 ## References
 
